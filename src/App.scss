@@ -1,0 +1,77 @@
+.site-shell {
+    display: grid;
+    grid-template-areas:
+        "sidebar topbar"
+        "sidebar content";
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+    height: 100vh;
+    width: 100vw;
+
+
+    .site-sidenav {
+        grid-area: sidebar;
+        display: none;
+        width: 0;
+        background-color: #16130e;
+        border-right: 1px solid #4e4638;
+
+        &.open {
+            display: block;
+            width: 220px;
+        }
+
+
+        .sidenav-toolbar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .brand-title {
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                font-weight: 700;
+                color: var(--mui-palette-primary-main);
+                font-size: 1.2rem;
+                font-size: 1rem;
+            }
+
+            .brand-logo {
+                height: 32px;
+                width: auto;
+            }
+        }
+
+        .sidenav-icon {
+            height: 36px;
+            width: auto;
+        }
+    }
+
+
+
+    .topbar {
+        grid-area: topbar;
+        position: static;
+
+        .topbar-toolbar {
+            background-color: #1f1b15;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            img {
+                height: 32px;
+                width: auto;
+            }
+        }
+    }
+
+    .site-content {
+        grid-area: content;
+        padding: 16px;
+        display: flex;
+        justify-content: center;
+        overflow: auto;
+    }
+}

@@ -1,0 +1,22 @@
+body {
+  color-scheme: dark;
+  background: linear-gradient(180deg, #1a1a1a 0%, #222220 100%);
+  color: var(--mat-sys-on-background);
+  font: var(--mat-sys-body-medium);
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit
+}
