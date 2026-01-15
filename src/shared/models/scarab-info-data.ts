@@ -1,4 +1,4 @@
-import ScarabRarity from './scarab-rarity-data';
+import { type ScarabRarity } from './scarab-rarity-data';
 
 export interface ScarabInfo {
     id: string;
@@ -17,7 +17,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5afc346c84/LesserScarabAbyss.png',
         description: 'Area contains an additional Abyss',
         flavourText: 'They search forever for more souls to drag to the dark.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'abyss-scarab-of-edifice': {
         id: 'abyss-scarab-of-edifice',
@@ -27,7 +27,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Abysses in Area that do not lead to an Abyssal Depths lead to a Stygian Spire Abysses in Area spawn Hoards as they travel',
         flavourText: 'Their empires ghastly and gaunt glitter with gold.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'abyss-scarab-of-multitudes': {
         id: 'abyss-scarab-of-multitudes',
@@ -36,7 +36,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c78d645398/NormalScarabAbyss.png',
         description: 'Abysses in Area spawn 50% increased Monsters',
         flavourText: 'They ceaselessly sprout from the murderous earth.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'abyss-scarab-of-profound-depth': {
         id: 'abyss-scarab-of-profound-depth',
@@ -46,7 +46,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Monsters from Abysses in Areas have increased Difficulty and Reward for each prior Pit in that Abyss',
         flavourText: 'The deeper we dig, the more we find, be it fortune or foe.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'ambush-scarab': {
         id: 'ambush-scarab',
@@ -55,7 +55,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJTdHJvbmdib3hlcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5600ee7971/LesserScarabStrongboxes.png',
         description: 'Area contains 3 additional Strongboxes',
         flavourText: "Is it still an ambush if you're expecting it?",
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'ambush-scarab-of-containment': {
         id: 'ambush-scarab-of-containment',
@@ -65,7 +65,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             "Area contains many additional Strongboxes Area's inhabitants are lying in ambush",
         flavourText: 'The silence belies lurking doom.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'ambush-scarab-of-discernment': {
         id: 'ambush-scarab-of-discernment',
@@ -74,7 +74,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9BbHRUaWVyNFNjYXJhYlN0cm9uZ2JveGVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/74111052f4/AltTier4ScarabStrongboxes.png',
         description: 'Strongboxes in Area are more likely to be rarer varieties',
         flavourText: 'A keen eye sorts the worthy from the chaff.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'ambush-scarab-of-hidden-compartments': {
         id: 'ambush-scarab-of-hidden-compartments',
@@ -83,7 +83,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJTdHJvbmdib3hlcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/46451362bc/NormalScarabStrongboxes.png',
         description: '15% Chance for Strongboxes in Area to be openable again',
         flavourText: 'Beneath the obvious lies the real treasure...',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'ambush-scarab-of-potency': {
         id: 'ambush-scarab-of-potency',
@@ -92,7 +92,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiU3Ryb25nYm94ZXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8b46f6270a/GreaterScarabStrongboxes.png',
         description: '75% Increased effect of Explicit Modifiers on Strongboxes in Area',
         flavourText: 'The locksmith dreams of building a better box.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'anarchy-scarab': {
         id: 'anarchy-scarab',
@@ -101,7 +101,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJBbmFyY2h5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/89174f2e33/LesserScarabAnarchy.png',
         description: 'Area contains 4 additional Rogue Exiles',
         flavourText: "On Wraeclast, it's kill or be killed.",
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'anarchy-scarab-of-gigantification': {
         id: 'anarchy-scarab-of-gigantification',
@@ -111,7 +111,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Wild Rogue Exiles in Area have a 30% chance to be replaced with a Rogue Giant',
         flavourText: 'The consumption of sulphite can cause strange growth.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'anarchy-scarab-of-partnership': {
         id: 'anarchy-scarab-of-partnership',
@@ -120,7 +120,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiQW5hcmNoeSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/08125ce822/GreaterScarabAnarchy.png',
         description: 'Wild Rogue Exiles in Area have a 50% chance to appear in pairs',
         flavourText: 'Among exiles, alliances shift and change constantly.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'bestiary-scarab': {
         id: 'bestiary-scarab',
@@ -129,7 +129,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJCZWFzdHMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ea23afd0ff/LesserScarabBeasts.png',
         description: 'Area contains Einhar',
         flavourText: 'The Beastmaster answers the call.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'bestiary-scarab-of-duplicating': {
         id: 'bestiary-scarab-of-duplicating',
@@ -138,7 +138,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiQmVhc3RzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7225b9e62b/GreaterScarabBeasts.png',
         description: 'Create a copy of Beasts captured in Area',
         flavourText: "What's better than one captured beast, exile?",
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'bestiary-scarab-of-the-herd': {
         id: 'bestiary-scarab-of-the-herd',
@@ -147,7 +147,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJCZWFzdHMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0f4dc83dc5/NormalScarabBeasts.png',
         description: 'Area contains 5 additional Red Beasts if it contains Einhar',
         flavourText: 'The First Ones ran rampant and free in the forests of old.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'betrayal-scarab': {
         id: 'betrayal-scarab',
@@ -156,7 +156,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJCZXRyYXlhbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/26d3ff70f1/LesserScarabBetrayal.png',
         description: 'Area contains Jun',
         flavourText: 'The Syndicate must pay for what they have done.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'betrayal-scarab-of-reinforcements': {
         id: 'betrayal-scarab-of-reinforcements',
@@ -166,7 +166,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Immortal Syndicate Members in Area have 50% increased chance to be accompanied by reinforcements',
         flavourText: 'Move and countermove.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'betrayal-scarab-of-the-allflame': {
         id: 'betrayal-scarab-of-the-allflame',
@@ -175,7 +175,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJCZXRyYXlhbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/01b158342c/NormalScarabBetrayal.png',
         description: '75% Increased number of Monster Packs Substituted by Allflame Embers in Area',
         flavourText: 'Those that can never die fear only pain.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'beyond-scarab': {
         id: 'beyond-scarab',
@@ -185,7 +185,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Slaying enemies close together in Area can attract monsters from Beyond this realm',
         flavourText: 'The silent wall and the raging storm oppose the endless swarm.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'beyond-scarab-of-haemophilia': {
         id: 'beyond-scarab-of-haemophilia',
@@ -194,7 +194,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJCZXlvbmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/66114ee2e9/NormalScarabBeyond.png',
         description: 'Beyond Portals in Area have 50% increased Merging Radius',
         flavourText: 'Reality itself begins to bleed.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'beyond-scarab-of-resurgence': {
         id: 'beyond-scarab-of-resurgence',
@@ -204,7 +204,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Beyond Bosses in Area are enraged on low life Beyond Bosses in Area drop 100% increased Tainted Currency Beyond Portals in Area have 30% increased chance to spawn a Unique Boss',
         flavourText: 'They hunger.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'beyond-scarab-of-the-invasion': {
         id: 'beyond-scarab-of-the-invasion',
@@ -214,7 +214,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Rare and Unique Monsters slain in Area create 8 to 12 additional Beyond Portals',
         flavourText: 'The fated hour is almost nigh.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'blight-scarab': {
         id: 'blight-scarab',
@@ -223,7 +223,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJCbGlnaHQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/c35814598b/LesserScarabBlight.png',
         description: 'Area contains a Blight Encounter',
         flavourText: 'The tendrils creep and grow...',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'blight-scarab-of-blooming': {
         id: 'blight-scarab-of-blooming',
@@ -233,7 +233,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Blight Encounters in Area have up to 3 additional Unique Bosses Unique enemies in Blight Encounters have 100% increased life Tier 14+ Blighted Maps found in Area drop as Blight-Ravaged Maps instead',
         flavourText: 'Once a century, the Blight spills forth...',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'blight-scarab-of-invigoration': {
         id: 'blight-scarab-of-invigoration',
@@ -244,7 +244,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
             'Each Empowering Tower in Areas grants Blighted Monsters in range increased Difficulty and Reward',
         flavourText:
             'Reversing the polarity of the compression modulator seems to have intriguing effects...',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'blight-scarab-of-the-blightheart': {
         id: 'blight-scarab-of-the-blightheart',
@@ -254,7 +254,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Blight Encounters in Area have one Blighted Chest Blight Encounters in Area spawn many more waves of Enemies Blighted Chests in Area grow larger and more rewarding the more Blighted Enemies are slain',
         flavourText: 'The core grows larger with each cycle, doomed to spill forth...',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'breach-scarab': {
         id: 'breach-scarab',
@@ -263,7 +263,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJCcmVhY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/37bd40da6c/LesserScarabBreach.png',
         description: 'Area contains 2 additional Breaches',
         flavourText: 'They are never far.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'breach-scarab-of-lordship': {
         id: 'breach-scarab-of-lordship',
@@ -272,7 +272,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiQnJlYWNoIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/6c012fae5c/GreaterScarabBreach.png',
         description: 'Breaches in Area each contain a Breachlord',
         flavourText: 'Their kingdoms always seek expansion.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'breach-scarab-of-resonant-cascade': {
         id: 'breach-scarab-of-resonant-cascade',
@@ -282,7 +282,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Breaches in Areas open and close 10% faster for each Breach already opened Monsters from Breaches in Areas have increased Difficulty and Reward for each Breach already opened',
         flavourText: 'Reality weakens with each new wound.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'breach-scarab-of-snares': {
         id: 'breach-scarab-of-snares',
@@ -292,7 +292,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Breaches in Area have 3 to 5 additional Clasped Hands Clasped Hands in Area are guarded by a rare Breach Monster',
         flavourText: 'Care where you step.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'breach-scarab-of-splintering': {
         id: 'breach-scarab-of-splintering',
@@ -302,7 +302,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Breach Monsters in Area drop 50% more Breach Splinters Clasped Hands in Area drop 50% more Breach Splinters',
         flavourText: 'Bit by bit.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'cartography-scarab-of-corruption': {
         id: 'cartography-scarab-of-corruption',
@@ -311,7 +311,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiTWFwcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/2567494a92/GreaterScarabMaps.png',
         description: 'Non-Unique Maps found in Area are Corrupted with 8 Modifiers',
         flavourText: 'Corruption bleeds between realities.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'cartography-scarab-of-escalation': {
         id: 'cartography-scarab-of-escalation',
@@ -320,7 +320,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJNYXBzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c982c28d52/LesserScarabMaps.png',
         description: '10% increased Maps found in Area for each Map Modifier affecting Area',
         flavourText: 'Opportunity thrives where dreams are most perilous.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'cartography-scarab-of-risk': {
         id: 'cartography-scarab-of-risk',
@@ -329,7 +329,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJNYXBzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0baaf413d0/NormalScarabMaps.png',
         description: 'Area has 2 additional random Modifiers',
         flavourText: 'What we see in the mirror can only be our own reflection.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'cartography-scarab-of-the-multitude': {
         id: 'cartography-scarab-of-the-multitude',
@@ -339,7 +339,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Area contains 8 to 12 additional packs of Difficult and Rewarding Monsters which drop 300% increased Maps',
         flavourText: 'There is no end, no horizon.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'delirium-scarab': {
         id: 'delirium-scarab',
@@ -348,7 +348,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJEZWxpcml1bSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ccb0e23ff2/LesserScarabDelirium.png',
         description: 'Area contains a Mirror of Delirium',
         flavourText: 'A perfectly innocuous Scarab that does nothing at all.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'delirium-scarab-of-delusions': {
         id: 'delirium-scarab-of-delusions',
@@ -357,7 +357,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYkRlbGlyaXVtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/6416ee8493/Tier4ScarabDelirium.png',
         description: 'Maps found in Area have layers of Delirium',
         flavourText: 'What are you talking about? The Atlas was always like this.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'delirium-scarab-of-mania': {
         id: 'delirium-scarab-of-mania',
@@ -367,7 +367,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Delirium Reward Meters fill 100% faster in Area Delirium in Area increases 50% faster with distance from the mirror',
         flavourText: "They're so loud! Why are they so loud?! All you can do is scream!",
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'delirium-scarab-of-neuroses': {
         id: 'delirium-scarab-of-neuroses',
@@ -377,7 +377,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Delirium Encounters in Area contain all Unique Delirium Bosses Can only be used with Tier 11+ Maps',
         flavourText: 'Toothy grins shine in the dark.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'delirium-scarab-of-paranoia': {
         id: 'delirium-scarab-of-paranoia',
@@ -386,7 +386,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiRGVsaXJpdW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/c723c51ba6/GreaterScarabDelirium.png',
         description: 'Delirium Encounters in Area generate 2 additional Reward types',
         flavourText: 'If it seems too good to be true...',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'divination-scarab-of-pilfering': {
         id: 'divination-scarab-of-pilfering',
@@ -396,7 +396,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Divination Cards which drop in Area are stolen by a Final Map Boss That Final Map Boss becomes more Difficult and deals increased Damage the more Divination Cards they have stolen That Final Map Boss duplicates all stolen Divination Cards when defeated',
         flavourText: 'If you do not seize your fate, someone else will.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'divination-scarab-of-plenty': {
         id: 'divination-scarab-of-plenty',
@@ -406,7 +406,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Area contains 6 to 10 additional Packs of Divination Touched Magic Monsters that have 1000% increased chance to drop Divination Cards',
         flavourText: 'We create a thousand futures with every action.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'divination-scarab-of-the-cloister': {
         id: 'divination-scarab-of-the-cloister',
@@ -416,7 +416,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             "Area contains 8 to 12 additional packs of Doedre's Devoted Doedre's Devoted have 1% additional chance to drop a Stacked Deck",
         flavourText: 'No disease can be contained forever.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'domination-scarab': {
         id: 'domination-scarab',
@@ -425,7 +425,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJEb21pbmF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/56e13db37d/LesserScarabDomination.png',
         description: 'Area contains 2 additional Shrines',
         flavourText: 'A simple exchange. Blood for power.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'domination-scarab-of-apparitions': {
         id: 'domination-scarab-of-apparitions',
@@ -434,7 +434,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJEb21pbmF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/9ef9fd8595/NormalScarabDomination.png',
         description: 'Area contains 2 additional Apparition Shrines',
         flavourText: 'Some paths to power lead only to madness.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'domination-scarab-of-evolution': {
         id: 'domination-scarab-of-evolution',
@@ -443,7 +443,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiRG9taW5hdGlvbiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/88bb71ff95/GreaterScarabDomination.png',
         description: 'Area contains an additional Evolving Shrine',
         flavourText: 'The Atlas and Wraeclast share one terrifying secret.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'domination-scarab-of-terrors': {
         id: 'domination-scarab-of-terrors',
@@ -453,7 +453,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Shrines in Area are guarded by an Atlas Boss Modifiers to the Final Map Boss also apply to these Atlas Bosses',
         flavourText: 'Whatever the prize, fight for it.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'essence-scarab': {
         id: 'essence-scarab',
@@ -463,7 +463,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description: 'Area contains 2 additional Imprisoned Monsters',
         flavourText:
             "It is perfectly safe, the creatures trapped inside couldn't possibly still be living.",
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'essence-scarab-of-adaptation': {
         id: 'essence-scarab-of-adaptation',
@@ -473,7 +473,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Imprisoned Monsters released in Areas grant a random Essence Modifier to another Imprisoned Monster in the Area Imprisoned Monsters in Areas have increased Difficulty and Reward for each Essence Modifier',
         flavourText: 'The crystalline lattice expands in directions alien to the mortal mind.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'essence-scarab-of-ascent': {
         id: 'essence-scarab-of-ascent',
@@ -482,7 +482,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJFc3NlbmNlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3f918a4115/NormalScarabEssence.png',
         description: 'Essences found in Area are a tier higher',
         flavourText: 'A more perfect facet cannot be achieved.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'essence-scarab-of-calcification': {
         id: 'essence-scarab-of-calcification',
@@ -492,7 +492,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Rare monsters that are natural inhabitants of the Area are imprisoned by Essences',
         flavourText: 'The crystals... can spread?',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'essence-scarab-of-stability': {
         id: 'essence-scarab-of-stability',
@@ -503,7 +503,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
             'Using a Remnant of Corruption in Area can only result in upgrading or transforming Essences',
         flavourText:
             'With the right tools and a precise hand, the manipulation of the crystals can be made predictable.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'expedition-scarab': {
         id: 'expedition-scarab',
@@ -512,7 +512,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJFeHBlZGl0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e9bb9fa480/LesserScarabExpedition.png',
         description: 'Area contains an Expedition Encounter',
         flavourText: 'They come from across the sea in search of ancient truth.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'expedition-scarab-of-archaeology': {
         id: 'expedition-scarab-of-archaeology',
@@ -522,7 +522,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Remnants in Expedition Encounters in Area have 2 additional Suffixes and Prefixes',
         flavourText: 'Curiosity leads to wisdom. Wisdom leads to power.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'expedition-scarab-of-runefinding': {
         id: 'expedition-scarab-of-runefinding',
@@ -532,7 +532,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Expedition Encounters in Area have 100% increased number of Runic Monster Markers',
         flavourText: 'That which came from the stars longs to return.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'expedition-scarab-of-verisium-powder': {
         id: 'expedition-scarab-of-verisium-powder',
@@ -542,7 +542,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Expedition Encounters in Area have 50% increased number of Explosives 80% increased Explosive Radius',
         flavourText: 'A properly refined pinch makes all the difference.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'harbinger-scarab': {
         id: 'harbinger-scarab',
@@ -551,7 +551,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJIYXJiaW5nZXJzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1940157b44/LesserScarabHarbingers.png',
         description: 'Area contains 3 additional Harbingers',
         flavourText: 'Their troops came in numbers uncountable and from lands unknown.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'harbinger-scarab-of-obelisks': {
         id: 'harbinger-scarab-of-obelisks',
@@ -561,7 +561,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Harbingers in Area spawn Empowered Obelisks Empowered Obelisks drop Currency Shards when defeated',
         flavourText: 'They seek to establish an unknown pattern.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'harbinger-scarab-of-regency': {
         id: 'harbinger-scarab-of-regency',
@@ -571,7 +571,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Harbingers in Area have a 50% chance to be replaced by a powerful Harbinger Boss',
         flavourText: 'The truly noble wage war from the front.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'harbinger-scarab-of-warhoards': {
         id: 'harbinger-scarab-of-warhoards',
@@ -581,7 +581,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description: 'Currency shards dropped by Harbingers in Area are duplicated',
         flavourText:
             'For those who can leverage it, war can be as much a machine of profit as it is death.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'harvest-scarab': {
         id: 'harvest-scarab',
@@ -590,7 +590,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJIYXJ2ZXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0951fed47e/LesserScarabHarvest.png',
         description: 'Area contains the Sacred Grove',
         flavourText: 'Hidden routes lead to vales of shadow and light...',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'harvest-scarab-of-cornucopia': {
         id: 'harvest-scarab-of-cornucopia',
@@ -600,7 +600,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'If Area contains the Sacred Grove, it will contain up to 1 additional Tier 4 seed of each type, if possible',
         flavourText: 'The taller the tree, the better the fruit.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'harvest-scarab-of-doubling': {
         id: 'harvest-scarab-of-doubling',
@@ -610,7 +610,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Lifeforce dropped by Harvest Monsters in Area is duplicated Harvest Monsters in Area have 100% more Life',
         flavourText: 'A good season brings bounty.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'horned-scarab-of-awakening': {
         id: 'horned-scarab-of-awakening',
@@ -619,7 +619,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9TdXBlclNjYXJhYjQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/10856e6528/SuperScarab4.png',
         description: 'You can select one Imbued crafting option on the Map Device',
         flavourText: 'The Atlas can be anything you want... and everything you want.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'horned-scarab-of-bloodlines': {
         id: 'horned-scarab-of-bloodlines',
@@ -628,7 +628,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9TdXBlclNjYXJhYjEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8f232821fa/SuperScarab1.png',
         description: 'Area has 150% increased Magic Monsters',
         flavourText: 'Only the hardiest survive. Only survivors perpetuate.',
-        rarity: ScarabRarity.Extreme,
+        rarity: 'Extreme',
     },
     'horned-scarab-of-glittering': {
         id: 'horned-scarab-of-glittering',
@@ -638,7 +638,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Players in Area gain increased Item Rarity for each Monster slain, up to 400%, decaying over time',
         flavourText: 'Wealth flows to those that shine brightest.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'horned-scarab-of-nemeses': {
         id: 'horned-scarab-of-nemeses',
@@ -647,7 +647,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9TdXBlclNjYXJhYjIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/f4c8c526ba/SuperScarab2.png',
         description: 'Rare Monsters in Area have 2 additional Modifiers',
         flavourText: 'Glory draws ever tighter its own doom.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'horned-scarab-of-pandemonium': {
         id: 'horned-scarab-of-pandemonium',
@@ -657,7 +657,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Monster packs in Area have a 15% chance to be replaced by a random Atlas Boss Modifiers to the Final Map Boss also apply to these Atlas Bosses',
         flavourText: 'Punctured dreams bleed into the mind.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'horned-scarab-of-preservation': {
         id: 'horned-scarab-of-preservation',
@@ -666,7 +666,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9TdXBlclNjYXJhYjMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ce4ee43474/SuperScarab3.png',
         description: 'Other Scarabs are not consumed on use',
         flavourText: 'We must not forget those who came before.',
-        rarity: ScarabRarity.Extreme,
+        rarity: 'Extreme',
     },
     'horned-scarab-of-tradition': {
         id: 'horned-scarab-of-tradition',
@@ -676,7 +676,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'All Rare and Unique Monsters in Area have dropped items transformed by a Reward Modifier',
         flavourText: 'To the strongest, prosperity be thine.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'incursion-scarab': {
         id: 'incursion-scarab',
@@ -685,7 +685,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/44cc3c3c34/LesserScarabIncursion.png',
         description: 'Area contains Alva',
         flavourText: 'Uncover the secrets of the Vaal one incursion at a time.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'incursion-scarab-of-champions': {
         id: 'incursion-scarab-of-champions',
@@ -695,7 +695,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Incursions in Area have a 35% chance for all Monsters to be at least Magic Incursions in Area have 15% increased Pack Size',
         flavourText: 'Only the best served in Atzoatl.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'incursion-scarab-of-invasion': {
         id: 'incursion-scarab-of-invasion',
@@ -704,7 +704,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/992c5f7548/NormalScarabIncursion.png',
         description: 'Area contains 12 to 16 additional packs of Incursion Monsters',
         flavourText: 'A gate, once opened, may swing in either direction.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'incursion-scarab-of-timelines': {
         id: 'incursion-scarab-of-timelines',
@@ -714,7 +714,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Final Architect slain in Area will drop an Itemised Temple  Itemised Temples dropped in Area are generated based on current Temple layout, but with randomised room tiers',
         flavourText: 'They say if you go far enough, you will meet yourself...',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'influencing-scarab-of-conversion': {
         id: 'influencing-scarab-of-conversion',
@@ -724,7 +724,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Tier 14+ Maps found in Area have a chance to drop as Shaper Guardian, Elder Guardian, Conqueror or Unique Synthesised Maps instead',
         flavourText: 'Memories resound in the Atlas, echoing forever.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'influencing-scarab-of-hordes': {
         id: 'influencing-scarab-of-hordes',
@@ -733,7 +733,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiRWxkZXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2bd3ed1eca/GreaterScarabElder.png',
         description: 'Influenced Monster Packs in Area have 40% increased Pack Size',
         flavourText: 'Ideas cannot be contained.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'influencing-scarab-of-the-elder': {
         id: 'influencing-scarab-of-the-elder',
@@ -742,7 +742,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJFbGRlciIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/11cabe4d12/LesserScarabElder.png',
         description: 'Adds Elder Influence outcome to Area',
         flavourText: 'Beyond the light lies only the void.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'influencing-scarab-of-the-shaper': {
         id: 'influencing-scarab-of-the-shaper',
@@ -751,7 +751,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJTaGFwZXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9e83e315c9/LesserScarabShaper.png',
         description: 'Adds Shaper Influence outcome to Area',
         flavourText: 'A sea of stars awaits those who dare imagine.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'kalguuran-scarab': {
         id: 'kalguuran-scarab',
@@ -760,7 +760,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJTZXR0bGVycyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c14c3a7ef3/LesserScarabSettlers.png',
         description: 'Area contains an additional Ore Deposit',
         flavourText: 'Rich veins run deeper still.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'kalguuran-scarab-of-guarded-riches': {
         id: 'kalguuran-scarab-of-guarded-riches',
@@ -769,7 +769,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJTZXR0bGVycyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0907b7281e/NormalScarabSettlers.png',
         description: 'Monsters guarding Ore Deposits in Area are at least Magic',
         flavourText: "Digging's the easy part.",
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'kalguuran-scarab-of-refinement': {
         id: 'kalguuran-scarab-of-refinement',
@@ -778,7 +778,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiU2V0dGxlcnMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9b76c1fb39/GreaterScarabSettlers.png',
         description: 'Ore Deposits in Area grant Smelted Bars instead of Marking Ore',
         flavourText: "Ore's true worth lies not in stone, but in what it becomes.",
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'legion-scarab': {
         id: 'legion-scarab',
@@ -787,7 +787,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJMZWdpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0006525c3c/LesserScarabLegion.png',
         description: 'Area contains an additional Legion Encounter',
         flavourText: 'What good is peace to a warrior?',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'legion-scarab-of-command': {
         id: 'legion-scarab-of-command',
@@ -796,7 +796,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9BbHROb3JtYWxTY2FyYWJMZWdpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8c2976d5a7/AltNormalScarabLegion.png',
         description: 'Legion Factions in Area are accompanied by a General',
         flavourText: 'Cut off the head and the snake will perish.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'legion-scarab-of-eternal-conflict': {
         id: 'legion-scarab-of-eternal-conflict',
@@ -806,7 +806,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Legion Monsters in Area can be broken out of Stasis multiple times Legion Monsters in Area gain increased Difficulty and Reward for each time they are broken out',
         flavourText: 'An eternity of blood. Glorious.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'legion-scarab-of-officers': {
         id: 'legion-scarab-of-officers',
@@ -815,7 +815,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJMZWdpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0edb9242f1/NormalScarabLegion.png',
         description: 'Legion Factions in Area have 5 additional Sergeants',
         flavourText: 'Even a battlefield has middle management.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'ritual-scarab-of-abundance': {
         id: 'ritual-scarab-of-abundance',
@@ -824,7 +824,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiUml0dWFsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2e76a61fb9/GreaterScarabRitual.png',
         description: 'Rituals in Area offer 100% increased Favours',
         flavourText: 'He draws ever closer...',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'ritual-scarab-of-selectiveness': {
         id: 'ritual-scarab-of-selectiveness',
@@ -834,7 +834,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Rerolling Favours at Ritual Altars in Area has no cost the first 2 times Ritual Altars in Area allow rerolling Favours 1 additional time',
         flavourText: 'Pick and choose which sacred tenets you prefer...',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'ritual-scarab-of-wisps': {
         id: 'ritual-scarab-of-wisps',
@@ -844,7 +844,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Ritual Altars in Area spawn a Wildwood Wisp Wildwood Wisps grant 100% increased Tribute Gained to nearby Players',
         flavourText: 'Trust in the Draíocht, and you shall never be alone.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'scarab-of-adversaries': {
         id: 'scarab-of-adversaries',
@@ -853,7 +853,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9BbHRMZXNzZXJTY2FyYWJNaXNjIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b51199868c/AltLesserScarabMisc.png',
         description: 'Area contains 4 additional Packs with Mirrored Rare Monsters',
         flavourText: 'They stand against you with equal enmity.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'scarab-of-bisection': {
         id: 'scarab-of-bisection',
@@ -863,7 +863,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'You can select the Nullify Prefixes or Nullify Suffixes crafting options on the Map Device',
         flavourText: 'When something is cut in half, which half is the original?',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'scarab-of-divinity': {
         id: 'scarab-of-divinity',
@@ -873,7 +873,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Up to 2 additional Rare Monsters in Area will be Pantheon-Touched Apparitions spawned by Pantheon-Touched Monsters deal 100% increased damage',
         flavourText: 'Faith transforms.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'scarab-of-hunted-traitors': {
         id: 'scarab-of-hunted-traitors',
@@ -882,7 +882,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiTWlzYyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/dfed2f59a3/GreaterScarabMisc.png',
         description: 'Area contains Hunted Traitors',
         flavourText: 'Nothing is as unforgiveable.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'scarab-of-monstrous-lineage': {
         id: 'scarab-of-monstrous-lineage',
@@ -891,7 +891,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJNaXNjIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/d89cac7adf/LesserScarabMisc.png',
         description: '40% increased Magic Pack Size',
         flavourText: 'The bloodlines evolve faster than they can be culled.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'scarab-of-radiant-storms': {
         id: 'scarab-of-radiant-storms',
@@ -900,7 +900,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYk1pc2MyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/a1a6f9261c/Tier4ScarabMisc2.png',
         description: 'Area contains a Resplendent Tempest',
         flavourText: 'The great cacophony of life roars to a crescendo.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'scarab-of-stability': {
         id: 'scarab-of-stability',
@@ -909,7 +909,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYk1pc2MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/42e3a0fccd/Tier4ScarabMisc.png',
         description: 'Portals to Area have a 50% chance to not be consumed on use',
         flavourText: 'Astonishing! A means to sustain the connection...',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'scarab-of-wisps': {
         id: 'scarab-of-wisps',
@@ -918,7 +918,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiTWlzYzEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/b96cb43b23/GreaterScarabMisc1.png',
         description: 'Monsters in Area have a chance to be Empowered by 2000 Wildwood Wisps',
         flavourText: 'The Draíocht connects everything that lives.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'sulphite-scarab': {
         id: 'sulphite-scarab',
@@ -927,7 +927,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJTdWxwaGl0ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1e18c30014/LesserScarabSulphite.png',
         description: 'Area contains Niko Map owner gains 150% more Sulphite',
         flavourText: 'Delve into darkness in search of the truth...',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'sulphite-scarab-of-fumes': {
         id: 'sulphite-scarab-of-fumes',
@@ -937,7 +937,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Sulphite found in Map Area releases Enraging Fumes Monsters affected by Enraging Fumes have 50% increased Item Quantity Sulphite in your maps is guarded by Monsters from the Azurite Mine',
         flavourText: 'When the land itself is sick, even the very ground rots and spills forth.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'titanic-scarab': {
         id: 'titanic-scarab',
@@ -947,7 +947,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Unique Monsters have 1% increased Toughness, Damage, Rarity and Quantity of items dropped per 1% increased Pack Size of Area',
         flavourText: 'What power lies in a name?',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'titanic-scarab-of-legend': {
         id: 'titanic-scarab-of-legend',
@@ -956,7 +956,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiVW5pcXVlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/6ec6815d00/GreaterScarabUnique.png',
         description: 'Unique Monsters in Area have 2 additional Monster Modifiers',
         flavourText: 'Power accumulates.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'titanic-scarab-of-treasures': {
         id: 'titanic-scarab-of-treasures',
@@ -966,7 +966,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Unique Monsters in Area have an additional Reward Unique Monsters in Area have 30% increased Toughness',
         flavourText: 'Greed is a trap of the mind.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'torment-scarab': {
         id: 'torment-scarab',
@@ -976,7 +976,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Area is haunted by 3 additional Tormented Spirits Tormented Spirits in Area have a 25% chance to be set free when Possessed Monsters are slain',
         flavourText: 'Their crimes in life haunt you in death.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'torment-scarab-of-peculiarity': {
         id: 'torment-scarab-of-peculiarity',
@@ -985,7 +985,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJUb3JtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b93daed118/NormalScarabTorment.png',
         description: 'Tormented Spirits in Area are replaced with unusual variants',
         flavourText: "Now there's a blood-curdling wail I haven't heard before!",
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'torment-scarab-of-possession': {
         id: 'torment-scarab-of-possession',
@@ -995,7 +995,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Rare Monsters in Area have a quarter chance to be Possessed by up to 1 Tormented Spirit',
         flavourText: 'The strong are never truly alone.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
     'ultimatum-scarab': {
         id: 'ultimatum-scarab',
@@ -1004,7 +1004,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJVbHRpbWF0dW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e0bf2875db/LesserScarabUltimatum.png',
         description: 'Area contains an Ultimatum Encounter',
         flavourText: 'A challenge may be requested at any time.',
-        rarity: ScarabRarity.Common,
+        rarity: 'Common',
     },
     'ultimatum-scarab-of-bribing': {
         id: 'ultimatum-scarab-of-bribing',
@@ -1014,7 +1014,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Ultimatum Monsters grant 150% increased Experience Ultimatum Encounters grant rewards as though you completed 2 additional Rounds',
         flavourText: 'A trial is only as incorruptible as its judge.',
-        rarity: ScarabRarity.Uncommon,
+        rarity: 'Uncommon',
     },
     'ultimatum-scarab-of-catalysing': {
         id: 'ultimatum-scarab-of-catalysing',
@@ -1024,7 +1024,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Ultimatum Encounters in Area will only offer Catalysts as Rewards to the Map Owner',
         flavourText: 'Most regret finding out how the powder is made.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'ultimatum-scarab-of-dueling': {
         id: 'ultimatum-scarab-of-dueling',
@@ -1033,7 +1033,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiVWx0aW1hdHVtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/42d067c281/GreaterScarabUltimatum.png',
         description: 'Ultimatum Encounters in Area will always lead to a Unique Boss if possible',
         flavourText: 'Victory is meaningless, failure will be mocked.',
-        rarity: ScarabRarity.Mythic,
+        rarity: 'Mythic',
     },
     'ultimatum-scarab-of-inscription': {
         id: 'ultimatum-scarab-of-inscription',
@@ -1043,6 +1043,6 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         description:
             'Ultimatum Encounter rewards in Area offering Catalysts will offer Inscribed Ultimatums to the Map Owner instead',
         flavourText: 'There is always a wager to be made... if you can afford it.',
-        rarity: ScarabRarity.Rare,
+        rarity: 'Rare',
     },
 };
