@@ -51,10 +51,10 @@ export const scarabInfos: Record<string, ScarabInfo> = {
     'ambush-scarab': {
         id: 'ambush-scarab',
         name: 'Ambush Scarab',
-        regex: "u'",
+        regex: 'u\'',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJTdHJvbmdib3hlcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5600ee7971/LesserScarabStrongboxes.png',
         description: 'Area contains 3 additional Strongboxes',
-        flavourText: "Is it still an ambush if you're expecting it?",
+        flavourText: 'Is it still an ambush if you\'re expecting it?',
         rarity: 'Common',
     },
     'ambush-scarab-of-containment': {
@@ -63,7 +63,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         regex: 'urk',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYlN0cm9uZ2JveGVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/dd7b8bd53f/Tier4ScarabStrongboxes.png',
         description:
-            "Area contains many additional Strongboxes Area's inhabitants are lying in ambush",
+            'Area contains many additional Strongboxes Area\'s inhabitants are lying in ambush',
         flavourText: 'The silence belies lurking doom.',
         rarity: 'Mythic',
     },
@@ -97,10 +97,10 @@ export const scarabInfos: Record<string, ScarabInfo> = {
     'anarchy-scarab': {
         id: 'anarchy-scarab',
         name: 'Anarchy Scarab',
-        regex: "it'",
+        regex: 'it\'',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJBbmFyY2h5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/89174f2e33/LesserScarabAnarchy.png',
         description: 'Area contains 4 additional Rogue Exiles',
-        flavourText: "On Wraeclast, it's kill or be killed.",
+        flavourText: 'On Wraeclast, it\'s kill or be killed.',
         rarity: 'Common',
     },
     'anarchy-scarab-of-gigantification': {
@@ -134,10 +134,10 @@ export const scarabInfos: Record<string, ScarabInfo> = {
     'bestiary-scarab-of-duplicating': {
         id: 'bestiary-scarab-of-duplicating',
         name: 'Bestiary Scarab of Duplicating',
-        regex: "at'",
+        regex: 'at\'',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiQmVhc3RzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7225b9e62b/GreaterScarabBeasts.png',
         description: 'Create a copy of Beasts captured in Area',
-        flavourText: "What's better than one captured beast, exile?",
+        flavourText: 'What\'s better than one captured beast, exile?',
         rarity: 'Rare',
     },
     'bestiary-scarab-of-the-herd': {
@@ -362,11 +362,11 @@ export const scarabInfos: Record<string, ScarabInfo> = {
     'delirium-scarab-of-mania': {
         id: 'delirium-scarab-of-mania',
         name: 'Delirium Scarab of Mania',
-        regex: "y'",
+        regex: 'y\'',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJEZWxpcml1bSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/9f8ae4cdb7/NormalScarabDelirium.png',
         description:
             'Delirium Reward Meters fill 100% faster in Area Delirium in Area increases 50% faster with distance from the mirror',
-        flavourText: "They're so loud! Why are they so loud?! All you can do is scream!",
+        flavourText: 'They\'re so loud! Why are they so loud?! All you can do is scream!',
         rarity: 'Uncommon',
     },
     'delirium-scarab-of-neuroses': {
@@ -414,7 +414,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         regex: 'loi',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJEaXZpbmF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/ac84db8246/LesserScarabDivination.png',
         description:
-            "Area contains 8 to 12 additional packs of Doedre's Devoted Doedre's Devoted have 1% additional chance to drop a Stacked Deck",
+            'Area contains 8 to 12 additional packs of Doedre\'s Devoted Doedre\'s Devoted have 1% additional chance to drop a Stacked Deck',
         flavourText: 'No disease can be contained forever.',
         rarity: 'Common',
     },
@@ -462,7 +462,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9MZXNzZXJTY2FyYWJFc3NlbmNlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c9f153a8cf/LesserScarabEssence.png',
         description: 'Area contains 2 additional Imprisoned Monsters',
         flavourText:
-            "It is perfectly safe, the creatures trapped inside couldn't possibly still be living.",
+            'It is perfectly safe, the creatures trapped inside couldn\'t possibly still be living.',
         rarity: 'Common',
     },
     'essence-scarab-of-adaptation': {
@@ -768,7 +768,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         regex: 'gg',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJTZXR0bGVycyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0907b7281e/NormalScarabSettlers.png',
         description: 'Monsters guarding Ore Deposits in Area are at least Magic',
-        flavourText: "Digging's the easy part.",
+        flavourText: 'Digging\'s the easy part.',
         rarity: 'Uncommon',
     },
     'kalguuran-scarab-of-refinement': {
@@ -777,7 +777,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         regex: 'ne,',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9HcmVhdGVyU2NhcmFiU2V0dGxlcnMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9b76c1fb39/GreaterScarabSettlers.png',
         description: 'Ore Deposits in Area grant Smelted Bars instead of Marking Ore',
-        flavourText: "Ore's true worth lies not in stone, but in what it becomes.",
+        flavourText: 'Ore\'s true worth lies not in stone, but in what it becomes.',
         rarity: 'Mythic',
     },
     'legion-scarab': {
@@ -984,7 +984,7 @@ export const scarabInfos: Record<string, ScarabInfo> = {
         regex: 'e!',
         icon: 'https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9Ob3JtYWxTY2FyYWJUb3JtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b93daed118/NormalScarabTorment.png',
         description: 'Tormented Spirits in Area are replaced with unusual variants',
-        flavourText: "Now there's a blood-curdling wail I haven't heard before!",
+        flavourText: 'Now there\'s a blood-curdling wail I haven\'t heard before!',
         rarity: 'Uncommon',
     },
     'torment-scarab-of-possession': {

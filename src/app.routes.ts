@@ -1,11 +1,11 @@
-import { createBrowserRouter, redirect } from "react-router";
-import App from "./App";
+import { createBrowserRouter, redirect } from 'react-router';
+import App from './App';
 
 
 
 export const router = createBrowserRouter([
   {
-    path: "/",
+    path: '/',
     Component: App,
     loader: (e) => e.unstable_pattern === '/' ? redirect('/scarabs') : true,
     children: [

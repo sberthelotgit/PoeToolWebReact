@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, Outlet } from 'react-router';
 import './App.scss';
+import { scarabInfos } from './shared/models/scarabs/scarab-info-data';
 import { poeToolTheme } from './theme';
 const queryClient = new QueryClient()
 
@@ -28,11 +29,11 @@ function App() {
                 <span className='brand-title'>POE TOOL</span>
               </Toolbar>
               <List >
-                <ListItem key='Scarabs' >
-                  <Link to="/scarabs" >
+                <ListItem key='Scarabs' className="sidenav-item" >
+                  <Link to="/scarabs" className='sidenav-link' >
                     <ListItemButton >
                       <ListItemIcon className="sidenav-icon">
-                        <img src='https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYlN0cm9uZ2JveGVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/dd7b8bd53f/Tier4ScarabStrongboxes.png' alt='Scarabs' className="sidenav-icon" />
+                        <img src={scarabInfos['ambush-scarab-of-containment'].icon} alt='Scarabs' className="sidenav-icon" />
                       </ListItemIcon>
                       <ListItemText primary='Scarabs' />
                     </ListItemButton>
@@ -58,7 +59,7 @@ function App() {
                 >
                   <MenuIcon />
                 </IconButton>
-                <img src='https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NhcmFicy9UaWVyNFNjYXJhYlN0cm9uZ2JveGVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/dd7b8bd53f/Tier4ScarabStrongboxes.png' alt="Scarabs" className="sidenav-icon" />
+                <img src={scarabInfos['ambush-scarab-of-containment'].icon} alt="Scarabs" className="sidenav-icon" />
                 <Typography variant="h6" component="div" sx={{ flexGrow: 1, }}>
                   Scarabs
                 </Typography>

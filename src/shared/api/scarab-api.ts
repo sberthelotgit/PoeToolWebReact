@@ -1,10 +1,10 @@
-import { scarabInfos, type ScarabInfo } from "../models/scarab-info-data";
-import { type Scarab } from "../models/scarabs";
+import { scarabInfos, type ScarabInfo } from '../models/scarabs/scarab-info-data';
+import { type Scarab } from '../models/scarabs/scarabs';
 
 export type ScarabVM = Scarab & ScarabInfo;
 
 
-const scarabEndpoint = 'https://sbpoetool-f7d2gyb3enf3g8cf.canadacentral-01.azurewebsites.net/scarab'
+const scarabEndpoint = 'http://192.168.2.63:5266/scarab'
 export function getScarabs(): Promise<ScarabVM[]> {
     return fetch(scarabEndpoint).then(res => res.json()).then(scarabs => scarabs.map(beautifyScarab));
 }

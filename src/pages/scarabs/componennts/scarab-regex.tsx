@@ -1,12 +1,19 @@
-export function ScarabRegex() {
-    return (<><div className="regex-container">
-        <div className="regex-label">Regex:</div>
-        <div className="regex">TODO</div>
-        <div
-            className="regex-copy"
+import type React from 'react';
 
-        >
-            Copy
+export interface IScarabRegexProps {
+    regex: string;
+}
+
+export const ScarabRegex: React.FC<IScarabRegexProps> = ({ regex }) => {
+    const handleCopyClicked = () => {
+        navigator.clipboard.writeText(regex);
+    };
+    return (<>
+        <div className="regex-container">
+            <div className="regex-label">Regex: </div>
+            <div className="regex">{regex}</div>
+            <div className="regex-copy" onClick={handleCopyClicked}>Copy</div>
         </div>
-    </div></>)
+    </>
+    )
 }
