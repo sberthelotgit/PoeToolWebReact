@@ -1,0 +1,1 @@
+export type Selection<T> = Record<string, T>;

@@ -1,14 +1,21 @@
-import { Checkbox, LinearProgress, List, ListItem, ListItemButton } from "@mui/material";
-import type { Scarab } from "../../../shared/models/scarabs";
+import { Checkbox, LinearProgress, List, ListItem, ListItemButton } from '@mui/material';
+import type { ScarabVM } from '../../../shared/api/scarab-api';
+import type { Selection } from '../../../shared/models/selection';
 
-export const ScarabList: React.FC<{ scarabs?: Scarab[], isPending: boolean }> = ({ scarabs, isPending }) => {
+interface IScarabListProps {
+    scarabs?: ScarabVM[];
+    isPending: boolean;
+    selection: Selection<ScarabVM>;
+    onScarabClick?: (scarab: ScarabVM) => void;
+}
 
+export const ScarabList: React.FC<IScarabListProps> = ({ scarabs, isPending, selection, onScarabClick }) => {
     if (isPending) return <LinearProgress />;
     return (<List className="scarab-list-items" disablePadding>
         {scarabs?.map(scarab => {
             const labelId = `checkbox-list-label-${scarab.id}`;
             return (
-                <ListItem disablePadding key={scarab.id} className="scarab-list-item " >
+                <ListItem disablePadding key={scarab.id} className="scarab-list-item " onClick={() => onScarabClick && onScarabClick(scarab)}>
                     <ListItemButton >
                         <div id={labelId} className="scarab-list-item-text">
                             <span>
@@ -24,6 +31,7 @@ export const ScarabList: React.FC<{ scarabs?: Scarab[], isPending: boolean }> = 
                             edge="end"
                             tabIndex={-1}
                             disableRipple
+                            checked={selection[scarab.id] !== undefined}
                             inputProps={{ 'aria-labelledby': labelId }}
                         />
                     </ListItemButton>
