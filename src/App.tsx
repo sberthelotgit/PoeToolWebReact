@@ -1,23 +1,37 @@
 
 import MenuIcon from '@mui/icons-material/Menu';
 import { AppBar, CssBaseline, IconButton, List, ListItem, ListItemButton, ListItemIcon, ListItemText, ThemeProvider, Toolbar, Typography } from '@mui/material';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
+import { useEffect, useState } from 'react';
 import { Link, Outlet } from 'react-router';
 import './App.scss';
+import { getLeagues } from './shared/api/league-api';
+import { LeagueSelector } from './shared/components/league-selector';
+import { setLeagues } from './shared/store/league-slice';
+import { useAppDispatch } from './shared/store/store';
 import { poeToolTheme } from './theme';
-const queryClient = new QueryClient()
 
 
 function App() {
   const [open, setOpen] = useState(true);
+  const dispatch = useAppDispatch();
+
+  const { data: leagues } = useQuery({
+    queryKey: ['leagues'],
+    queryFn: getLeagues,
+  });
+
+  useEffect(() => {
+    if (leagues) {
+      dispatch(setLeagues(leagues));
+    }
+  }, [leagues, dispatch]);
   const toggleDrawer = () =>
     setOpen(o => !o);
 
   return (
     <>
       <ThemeProvider theme={poeToolTheme}>
-        <QueryClientProvider client={queryClient}>
           <CssBaseline />
 
           <div className="site-shell">
@@ -62,13 +76,13 @@ function App() {
                 <Typography variant="h6" component="div" sx={{ flexGrow: 1, }}>
                   Scarabs
                 </Typography>
+                <LeagueSelector />
               </Toolbar>
             </AppBar>
             <div className='site-content'>
               <Outlet />
             </div>
           </div>
-        </QueryClientProvider>
       </ThemeProvider >
     </>
   )
